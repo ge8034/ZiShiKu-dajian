@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "question": "公司的工作时间是怎样的？",
+    "expected_doc": "考勤与假期制度.md",
+    "expected_section": "工作时间",
+    "category": "考勤"
+  },
+  {
+    "id": 2,
+    "question": "出差住宿标准是多少？",
+    "expected_doc": "财务报销制度.md",
+    "expected_section": "住宿标准",
+    "category": "财务"
+  },
+  {
+    "id": 3,
+    "question": "新员工入职当天需要带什么材料？",
+    "expected_doc": "入职与离职流程.md",
+    "expected_section": "需携带材料清单",
+    "category": "HR"
+  },
+  {
+    "id": 4,
+    "question": "公司的WiFi密码是什么？",
+    "expected_doc": "IT运维常见问题.md",
+    "expected_section": "WiFi连接",
+    "category": "IT"
+  },
+  {
+    "id": 5,
+    "question": "加班费怎么计算？",
+    "expected_doc": "考勤与假期制度.md",
+    "expected_section": "加班规定",
+    "category": "考勤"
+  },
+  {
+    "id": 6,
+    "question": "年假有几天？",
+    "expected_doc": "考勤与假期制度.md",
+    "expected_section": "年假",
+    "category": "HR"
+  },
+  {
+    "id": 7,
+    "question": "离职需要提前多久申请？",
+    "expected_doc": "入职与离职流程.md",
+    "expected_section": "主动离职",
+    "category": "HR"
+  },
+  {
+    "id": 8,
+    "question": "报销单张发票超过多少钱需要支付凭证？",
+    "expected_doc": "财务报销制度.md",
+    "expected_section": "报销发票要求",
+    "category": "财务"
+  },
+  {
+    "id": 9,
+    "question": "VPN怎么连接？",
+    "expected_doc": "IT运维常见问题.md",
+    "expected_section": "VPN使用说明",
+    "category": "IT"
+  },
+  {
+    "id": 10,
+    "question": "试用期多长？",
+    "expected_doc": "入职与离职流程.md",
+    "expected_section": "试用期管理",
+    "category": "HR"
+  },
+  {
+    "id": 11,
+    "question": "公司的学习基金是多少？",
+    "expected_doc": "员工手册.md",
+    "expected_section": "企业文化与价值观",
+    "category": "制度"
+  },
+  {
+    "id": 12,
+    "question": "病假超过5天工资怎么发？",
+    "expected_doc": "考勤与假期制度.md",
+    "expected_section": "病假",
+    "category": "HR"
+  },
+  {
+    "id": 13,
+    "question": "离职需要还哪些东西？",
+    "expected_doc": "入职与离职流程.md",
+    "expected_section": "离职需归还物品清单",
+    "category": "HR"
+  },
+  {
+    "id": 14,
+    "question": "公司允许使用ChatGPT吗？",
+    "expected_doc": "员工手册.md",
+    "expected_section": "信息安全规定",
+    "category": "安全"
+  },
+  {
+    "id": 15,
+    "question": "出差能坐商务舱吗？",
+    "expected_doc": "财务报销制度.md",
+    "expected_section": "交通标准",
+    "category": "财务"
+  },
+  {
+    "id": 16,
+    "question": "电脑坏了怎么办？",
+    "expected_doc": "IT运维常见问题.md",
+    "expected_section": "电脑无法开机",
+    "category": "IT"
+  },
+  {
+    "id": 17,
+    "question": "婚假有多少天？",
+    "expected_doc": "考勤与假期制度.md",
+    "expected_section": "婚假",
+    "category": "HR"
+  },
+  {
+    "id": 18,
+    "question": "招待费有什么限制？",
+    "expected_doc": "财务报销制度.md",
+    "expected_section": "招待费",
+    "category": "财务"
+  },
+  {
+    "id": 19,
+    "question": "新员工入职培训包括哪些内容？",
+    "expected_doc": "入职与离职流程.md",
+    "expected_section": "入职当天流程",
+    "category": "HR"
+  },
+  {
+    "id": 20,
+    "question": "邮件发不出去怎么办？",
+    "expected_doc": "IT运维常见问题.md",
+    "expected_section": "邮件无法发送",
+    "category": "IT"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"D:\\\\Learn-Codex\\\\ZSK-dajian\\\\rag-demo\")",
+      "Bash(export HF_ENDPOINT=https://hf-mirror.com)",
+      "Bash(python -c \"from sentence_transformers import SentenceTransformer; m = SentenceTransformer\\('BAAI/bge-small-zh-v1.5'\\); print\\('Model loaded OK'\\)\")",
+      "Bash(python step3_index.py)",
+      "Bash(pip install *)",
+      "Bash(python step5_eval.py)"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+# 自动生成的文件（运行脚本可重新生成）
+rag-demo/output/
+rag-demo/vector_db/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# 系统
+.DS_Store
+Thumbs.db
